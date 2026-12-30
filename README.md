@@ -24,7 +24,7 @@ Battery, case and ear status for AirPods on Android. Free, no ads, no account, n
 There is no APK download.
 
 ## Tested on
-Only **AirPods Pro 2 (USB-C)** with a Samsung Galaxy Z Fold, Android 16/17. Other models follow public information about what AirPods broadcast, so a feature can behave differently. Podly shows each item as working only after it really worked on your earbuds (Settings → Compatibility).
+The developer has tested only **AirPods Pro 2 (USB-C)** with a Samsung Galaxy Z Fold, Android 16/17. Users' reports also show **AirPods 5** on a Google Pixel 7 and **AirPods (3rd generation)** on a Google Pixel 6 (both Android 17) working for battery and 1% detail. Other models follow public information about what AirPods broadcast, so a feature can behave differently. Podly shows each item as working only after it really worked on your earbuds (Settings → Compatibility).
 
 **Please help:** if you have another model, open Settings → Compatibility → **Send my model's report**. It opens your email app with the model and which features worked. It contains no device name, address, location or battery history, and you can edit it before sending. Nothing is sent by Podly itself.
 
@@ -59,7 +59,7 @@ Podly แสดงแบตเตอรี่ เคส และสถานะ
 ไม่มีไฟล์ APK ให้ดาวน์โหลด
 
 ### ทดสอบกับอะไรมาแล้ว
-ทดสอบกับ **AirPods Pro 2 (USB-C)** บน Samsung Galaxy Z Fold เท่านั้น รุ่นอื่นทำงานตามข้อมูลสาธารณะ ฟีเจอร์อาจต่างกันได้ แต่ละรายการจะขึ้นว่าใช้ได้ต่อเมื่อทำงานจริงกับหูฟังของคุณ (ตั้งค่า → Compatibility)
+ผู้พัฒนาทดสอบเองกับ **AirPods Pro 2 (USB-C)** บน Samsung Galaxy Z Fold เท่านั้น และมีรายงานจากผู้ใช้ว่า **AirPods 5** บน Google Pixel 7 กับ **AirPods (รุ่นที่ 3)** บน Google Pixel 6 (Android 17 ทั้งคู่) อ่านแบตและค่าละเอียด 1% ได้ รุ่นอื่นทำงานตามข้อมูลสาธารณะ ฟีเจอร์อาจต่างกันได้ แต่ละรายการจะขึ้นว่าใช้ได้ต่อเมื่อทำงานจริงกับหูฟังของคุณ (ตั้งค่า → Compatibility)
 
 **ช่วยกันหน่อย:** ถ้ามีหูฟังรุ่นอื่น เปิด ตั้งค่า → Compatibility → **Send my model's report** แอปจะเปิดอีเมลพร้อมรุ่นและผลแต่ละฟีเจอร์ ไม่มีชื่ออุปกรณ์ ที่อยู่ ตำแหน่ง หรือประวัติแบต แก้ไขก่อนส่งได้ และ Podly ไม่ส่งอะไรเอง
 
